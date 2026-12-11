@@ -1,0 +1,2 @@
+[Offline mock — fixed answer]
+A token is a unit of text processed by a model. It can be a word, part of a word, or punctuation.
